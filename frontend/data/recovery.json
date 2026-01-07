@@ -1,0 +1,470 @@
+{
+  "Immediate_0_24_hours": [
+    {
+      "name": "Heart rate",
+      "time": "20 minutes",
+      "description": "Drops toward a calmer baseline."
+    },
+    {
+      "name": "Blood pressure",
+      "time": "20 minutes",
+      "description": "Vessels relax, BP begins normalising."
+    },
+    {
+      "name": "Peripheral circulation",
+      "time": "20 minutes",
+      "description": "Warmth returns to hands/feet as vasoconstriction reverses."
+    },
+    {
+      "name": "Carbon monoxide levels begin falling",
+      "time": "30 minutes",
+      "description": "CO detaches from blood, oxygen transport improves."
+    },
+    {
+      "name": "Adrenaline surge from last cigarette",
+      "time": "1 hour",
+      "description": "Nicotine-driven fight-or-flight spike clears."
+    },
+    {
+      "name": "Blood clotting tendency reduces",
+      "time": "2 hours",
+      "description": "Platelet overactivity from smoking drops."
+    },
+    {
+      "name": "Oxygen uptake improves",
+      "time": "4 hours",
+      "description": "With less CO and nicotine, oxygen enters tissues more easily."
+    },
+    {
+      "name": "Withdrawal hormones shift",
+      "time": "8 hours",
+      "description": "Early irritability and restlessness begin as nicotine drops."
+    },
+    {
+      "name": "Carbon monoxide fully cleared",
+      "time": "12 hours",
+      "description": "Blood oxygen returns to normal oxygen-carrying capacity."
+    },
+    {
+      "name": "Short-term heart attack spike resolved",
+      "time": "24 hours",
+      "description": "The high-risk window from the last cigarette ends."
+    }
+  ],
+  "Hours_24_72": [
+    {
+      "name": "Blood oxygen at full normal level",
+      "time": "24 hours",
+      "description": "With CO gone, oxygen saturation stabilises."
+    },
+    {
+      "name": "Acute inflammation drop",
+      "time": "24 hours",
+      "description": "Immediate smoke-induced inflammation begins falling."
+    },
+    {
+      "name": "Lung self-cleaning ON",
+      "time": "24 hours",
+      "description": "Mucus movement and airway clearance begin improving."
+    },
+    {
+      "name": "Nicotine withdrawal peak onset",
+      "time": "36 hours",
+      "description": "Strongest physical withdrawal symptoms build toward peak."
+    },
+    {
+      "name": "Nicotine fully eliminated",
+      "time": "48 hours",
+      "description": "No nicotine left in bloodstream."
+    },
+    {
+      "name": "Taste improvement",
+      "time": "48 hours",
+      "description": "Taste buds regain early sensitivity."
+    },
+    {
+      "name": "Smell improvement",
+      "time": "48 hours",
+      "description": "Olfactory receptors regain function."
+    },
+    {
+      "name": "Bronchial tube relaxation",
+      "time": "72 hours",
+      "description": "Airways open more easily."
+    },
+    {
+      "name": "Physical withdrawal peak passed",
+      "time": "72 hours",
+      "description": "Most intense symptoms subside."
+    },
+    {
+      "name": "Sleep disruption begins settling",
+      "time": "72 hours",
+      "description": "Nicotine-induced sleep fragmentation eases."
+    }
+  ],
+  "Week_1_Days_4_7": [
+    {
+      "name": "Resting heart rate stabilises",
+      "time": "4 days",
+      "description": "Baseline HR now reflects non-smoker physiology."
+    },
+    {
+      "name": "Hydration returns to normal",
+      "time": "4 days",
+      "description": "Nicotine's diuretic effect fully gone."
+    },
+    {
+      "name": "Early appetite normalisation",
+      "time": "5 days",
+      "description": "Body begins recalibrating hunger cues."
+    },
+    {
+      "name": "First mood stabilisation",
+      "time": "5 days",
+      "description": "Irritability decreases as physical dependence ends."
+    },
+    {
+      "name": "Chest tightness reduction",
+      "time": "5 days",
+      "description": "Breathing muscles relax."
+    },
+    {
+      "name": "Circulation improvement begins feeling noticeable",
+      "time": "6 days",
+      "description": "Walking and daily activity feel subtly easier."
+    },
+    {
+      "name": "Early cough change",
+      "time": "6 days",
+      "description": "Phlegm consistency and frequency shift."
+    },
+    {
+      "name": "Energy consistency improves",
+      "time": "6 days",
+      "description": "Without nicotine spikes, energy steadies."
+    },
+    {
+      "name": "Lung cilia reactivation",
+      "time": "7 days",
+      "description": "Cilia start clearing debris again."
+    },
+    {
+      "name": "Early airway clearing",
+      "time": "7 days",
+      "description": "More productive cough as lungs clear built-up toxins."
+    }
+  ],
+  "Weeks_2_4_Days_8_30": [
+    {
+      "name": "Breathing noticeably improves",
+      "time": "10 days",
+      "description": "Less shortness of breath during basic activity."
+    },
+    {
+      "name": "Exercise becomes easier",
+      "time": "14 days",
+      "description": "Oxygen delivery and circulation make movement lighter."
+    },
+    {
+      "name": "Daily cravings reduce in frequency",
+      "time": "14 days",
+      "description": "Cravings become less intrusive."
+    },
+    {
+      "name": "Skin blood flow improves",
+      "time": "21 days",
+      "description": "Colour, warmth, and brightness return."
+    },
+    {
+      "name": "Stress baseline stabilises",
+      "time": "21 days",
+      "description": "Emotional swings soften."
+    },
+    {
+      "name": "Psychological dependence decline #1",
+      "time": "21 days",
+      "description": "Automatic cigarette moments weaken."
+    },
+    {
+      "name": "Blood pressure long-term baseline stabilises",
+      "time": "30 days",
+      "description": "Vascular tone no longer fluctuates with nicotine cycles."
+    },
+    {
+      "name": "Cough frequency starts decreasing",
+      "time": "30 days",
+      "description": "Debris-clearing cough transitions to a lighter pattern."
+    },
+    {
+      "name": "Insulin sensitivity improves",
+      "time": "30 days",
+      "description": "Metabolic control strengthens."
+    },
+    {
+      "name": "Mood stability improves",
+      "time": "30 days",
+      "description": "Mental clarity and emotional calm become more consistent."
+    }
+  ],
+  "Months_2_3_Days_31_90": [
+    {
+      "name": "Exercise breathing improvement",
+      "time": "45 days",
+      "description": "Lung capacity supporting exertion becomes noticeably better."
+    },
+    {
+      "name": "Circulation significant improvement",
+      "time": "60 days",
+      "description": "Better oxygen delivery and reduced inflammation."
+    },
+    {
+      "name": "Mucus production drops",
+      "time": "60 days",
+      "description": "Airways feel cleaner."
+    },
+    {
+      "name": "Immune improvement",
+      "time": "60 days",
+      "description": "Fewer colds and quicker recovery."
+    },
+    {
+      "name": "Lung function +10%",
+      "time": "90 days",
+      "description": "Measureable increase in lung capacity and airflow."
+    },
+    {
+      "name": "Cough and wheeze decrease",
+      "time": "90 days",
+      "description": "Airways less reactive and irritated."
+    },
+    {
+      "name": "Physical fitness increase",
+      "time": "90 days",
+      "description": "Workouts feel easier; recovery improves."
+    },
+    {
+      "name": "Skin appearance restoration",
+      "time": "90 days",
+      "description": "Brighter skin with improved collagen and oxygenation."
+    },
+    {
+      "name": "Smell and taste full reset",
+      "time": "90 days",
+      "description": "Returned to non-smoker sensitivity."
+    },
+    {
+      "name": "Psychological dependence decline #2",
+      "time": "90 days",
+      "description": "Most triggers lose emotional weight."
+    }
+  ],
+  "Months_4_6": [
+    {
+      "name": "Lung function improvement #2",
+      "time": "120 days",
+      "description": "Clearer breathing under load."
+    },
+    {
+      "name": "Morning cough dramatically reduced",
+      "time": "120 days",
+      "description": "Less mucus and easier mornings."
+    },
+    {
+      "name": "Immune resilience strengthened",
+      "time": "150 days",
+      "description": "More stable immune defence."
+    },
+    {
+      "name": "Mental health baseline surpasses smoker baseline",
+      "time": "150 days",
+      "description": "Less anxiety and more emotional calm."
+    },
+    {
+      "name": "Identity shift into non-smoker",
+      "time": "150 days",
+      "description": "Self-perception changes to permanent non-smoker."
+    },
+    {
+      "name": "Cardiovascular fitness jump",
+      "time": "180 days",
+      "description": "Higher endurance and improved VO₂."
+    },
+    {
+      "name": "Skin ageing slowdown",
+      "time": "180 days",
+      "description": "Damage rate significantly decreases."
+    },
+    {
+      "name": "Sleep quality significantly improves",
+      "time": "180 days",
+      "description": "Deep sleep and REM stabilise."
+    },
+    {
+      "name": "Inflammation levels reduce",
+      "time": "180 days",
+      "description": "Whole-body inflammation trends downward."
+    },
+    {
+      "name": "Physical energy stability",
+      "time": "180 days",
+      "description": "Daily energy becomes consistent."
+    }
+  ],
+  "Months_6_12": [
+    {
+      "name": "Breathing comfort in daily life",
+      "time": "200 days",
+      "description": "Noticeably easier, lighter breaths."
+    },
+    {
+      "name": "Peripheral vascular disease risk reduction",
+      "time": "250 days",
+      "description": "Blood vessels become healthier."
+    },
+    {
+      "name": "Mental health long-term lift",
+      "time": "300 days",
+      "description": "Less stress and greater emotional balance."
+    },
+    {
+      "name": "Fertility improvement",
+      "time": "300 days",
+      "description": "Sperm quality and reproductive factors improve."
+    },
+    {
+      "name": "Diabetes risk improvement",
+      "time": "300 days",
+      "description": "Lower metabolic disease risk."
+    },
+    {
+      "name": "Heart attack risk major drop",
+      "time": "365 days",
+      "description": "Strong cardiovascular protection achieved."
+    },
+    {
+      "name": "Coronary heart disease risk cut in half",
+      "time": "365 days",
+      "description": "Major milestone for heart health."
+    },
+    {
+      "name": "Chronic inflammation significantly reduced",
+      "time": "365 days",
+      "description": "Body-wide healing continues."
+    },
+    {
+      "name": "Cravings rare",
+      "time": "365 days",
+      "description": "Most days have no cravings at all."
+    },
+    {
+      "name": "Chronic bronchitis symptoms much lower",
+      "time": "365 days",
+      "description": "Less wheeze and clearer lungs."
+    }
+  ],
+  "Year_1_5": [
+    {
+      "name": "Stroke risk major reduction",
+      "time": "2 years",
+      "description": "Sharp decline in stroke risk."
+    },
+    {
+      "name": "Cardiovascular disease long-arc healing",
+      "time": "2 years",
+      "description": "Ongoing vessel repair."
+    },
+    {
+      "name": "Mouth and throat cancer risk cut by half",
+      "time": "3 years",
+      "description": "Strong cancer risk reduction."
+    },
+    {
+      "name": "Esophageal cancer risk significantly lower",
+      "time": "3 years",
+      "description": "Meaningful long-term improvement."
+    },
+    {
+      "name": "Bladder, kidney, and pancreas cancer risk decline",
+      "time": "3 years",
+      "description": "Multi-organ benefits appear."
+    },
+    {
+      "name": "Immune ageing slows",
+      "time": "4 years",
+      "description": "Immune system stabilises."
+    },
+    {
+      "name": "Eye disease risk reduction",
+      "time": "5 years",
+      "description": "Lower cataract and macular degeneration risk."
+    },
+    {
+      "name": "COPD progression slowed",
+      "time": "5 years",
+      "description": "Damage progression slows if COPD is present."
+    },
+    {
+      "name": "Overall mortality improvement",
+      "time": "5 years",
+      "description": "Large improvement in life expectancy."
+    },
+    {
+      "name": "Relapse risk drastically lower",
+      "time": "5 years",
+      "description": "Identity and habit loops solidified."
+    }
+  ],
+  "Year_5_10": [
+    {
+      "name": "Lung cancer mortality cut in half",
+      "time": "10 years",
+      "description": "Lung cancer risk ~50% of a continuing smoker."
+    },
+    {
+      "name": "Esophageal cancer risk halved",
+      "time": "10 years",
+      "description": "Late-stage cancer risk drops sharply."
+    },
+    {
+      "name": "Larynx cancer risk halved",
+      "time": "10 years",
+      "description": "Major decrease in voice box cancer risk."
+    },
+    {
+      "name": "Pancreatic cancer risk decreases",
+      "time": "10 years",
+      "description": "One of the hardest cancer risks begins improving."
+    },
+    {
+      "name": "Bladder cancer risk decreases",
+      "time": "10 years",
+      "description": "Long-term detoxification benefit."
+    },
+    {
+      "name": "Cardiovascular disease near non-smoker level",
+      "time": "10 years",
+      "description": "Heart and blood vessel health match long-term non-smoker levels."
+    },
+    {
+      "name": "Life expectancy regained",
+      "time": "10 years",
+      "description": "Up to a decade of life potentially restored."
+    },
+    {
+      "name": "Chronic inflammation long-term low",
+      "time": "10 years",
+      "description": "Body-wide stability achieved."
+    },
+    {
+      "name": "Full psychological freedom",
+      "time": "10 years",
+      "description": "Smoking no longer part of identity or urge-cycle."
+    },
+    {
+      "name": "Lung function stabilisation",
+      "time": "10 years",
+      "description": "Max achievable lung recovery reached."
+    }
+  ]
+}

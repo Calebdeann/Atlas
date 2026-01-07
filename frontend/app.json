@@ -1,0 +1,112 @@
+{
+  "expo": {
+    "name": "Smokeless",
+    "slug": "smokeless",
+    "version": "2.0.8",
+    "orientation": "portrait",
+    "icon": "./assets/images/App Icon.png",
+    "scheme": "smokeless",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splashscreen.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFAEC"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "smokeless.bundle",
+      "buildNumber": "5",
+      "appleTeamId": "Q4BAWK2H83",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Smokeless needs access to your photo library so you can upload a profile picture.",
+        "NSUserTrackingUsageDescription": "We use tracking data to measure ad performance and improve your experience. Your data is never sold to third parties.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/App Icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.fastlanelabs.smokeless",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "com.google.android.gms.permission.AD_ID"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/App Icon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "root": "./app"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Smokeless needs access to your photo library so you can upload a profile picture."
+        }
+      ],
+      [
+        "react-native-appsflyer",
+        {
+          "shouldUseStrictMode": false,
+          "shouldUsePurchaseConnector": true
+        }
+      ],
+      "expo-tracking-transparency",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 21
+          },
+          "ios": {
+            "deploymentTarget": "15.1"
+          }
+        }
+      ],
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.994903508447-ic4m28eo7avslk0a28t7rt2qgr6hsqkt"
+        }
+      ],
+      [
+        "react-native-tiktok-business",
+        {
+          "appId": "6753584138",
+          "tiktokAppId": "7585152103650033672",
+          "disableTracking": false,
+          "disableAutomaticTracking": false,
+          "disableSKAdNetworkSupport": true
+        }
+      ]
+    ],
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/d23d0c51-ea50-4cbf-8889-a9bef7645aff"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "root": "./app"
+      },
+      "eas": {
+        "projectId": "d23d0c51-ea50-4cbf-8889-a9bef7645aff"
+      }
+    }
+  }
+}

@@ -1,0 +1,556 @@
+{
+  "modules": [
+    {
+      "name": "Preparation Exercise",
+      "timing": "Pre-quit",
+      "icon": "fitness",
+      "color": "#E9D5FF",
+      "lessons": [
+        {
+          "title": "Identity Frame",
+          "subheading": "Changing the way you view yourself as a smoker.",
+          "slides": [
+            { "index": 1, "headline": "Say with me...", "body": "" },
+            { "index": 2, "headline": "\"I am going to stop smoking today\"", "body": "" },
+            { "index": 3, "headline": "\"not tomorrow\"", "body": "" },
+            { "index": 4, "headline": "\"not when life gets easier\"", "body": "" },
+            { "index": 5, "headline": "Today.", "body": "" }
+          ]
+        },
+        {
+          "title": "Monster Model",
+          "subheading": "How to defeat your addiction monsters",
+          "slides": [
+            { "index": 1, "headline": "Your addiction has two parts", "body": "" },
+            { "index": 2, "headline": "The Big Monster = Brainwashing", "body": "The false beliefs that cigarettes relax you, calm you, comfort you, help you think, help you cope." },
+            { "index": 3, "headline": "The Little Monster = Nicotine Withdrawal", "body": "A tiny physical itch that disappears in a few days." },
+            { "index": 4, "headline": "Your task is simple:", "body": "Starve the little monster and expose the big one." }
+          ]
+        },
+        {
+          "title": "The 3 Questions",
+          "subheading": "It's time to be real with yourself",
+          "slides": [
+            { "index": 1, "headline": "You MUST answer these questions truthfully.", "body": "" },
+            { "index": 2, "headline": "Why do you want to be free of smoking?", "body": "Input: \"I want to be free because...\"" },
+            { "index": 3, "headline": "What has smoking actually done for you?", "body": "Input: \"Smoking has...\"" },
+            { "index": 4, "headline": "What do you believe smoking gives you?", "body": "Input: \"I believe smoking gives me...\"" },
+            { "index": 5, "headline": "Well done!", "body": "You will use these answers later." }
+          ]
+        },
+        {
+          "title": "The Rule Card",
+          "subheading": "The non negotiable rules you must follow",
+          "slides": [
+            { "index": 1, "headline": "If you are serious about quitting smoking", "body": "There are 3 rules you MUST follow." },
+            { "index": 2, "headline": "Rule 1:", "body": "You are not giving up anything.\nYou are gaining everything." },
+            { "index": 3, "headline": "Rule 2:", "body": "Craving is the sensation of the addiction dying." },
+            { "index": 4, "headline": "Rule 3:", "body": "One cigarette = Full relapse." }
+          ]
+        },
+        {
+          "title": "The PURGE",
+          "subheading": "There is NO GOING BACK...",
+          "slides": [
+            { "index": 1, "headline": "The PURGE has begun...", "body": "" },
+            { "index": 2, "headline": "Gather ALL your cigarettes", "body": "" },
+            { "index": 3, "headline": "Take out just one", "body": "" },
+            { "index": 4, "headline": "This will be your final cigarette", "body": "" },
+            { "index": 5, "headline": "Now throw everything else away.", "body": "But keep your single cigarette." }
+          ]
+        },
+        {
+          "title": "The Final Cigarette Ritual",
+          "subheading": "This is the beginning of the end",
+          "slides": [
+            { "index": 1, "headline": "You are about to smoke your last ever cigarette.", "body": "" },
+            { "index": 2, "headline": "When you do...", "body": "" },
+            { "index": 3, "headline": "Do not enjoy it...", "body": "" },
+            { "index": 4, "headline": "Observe it.", "body": "Notice the taste.\nNotice the chemical burning.\nNotice the haze.\nNotice no satisfaction.\nNotice the fact it solves nothing." },
+            { "index": 5, "headline": "You think you enjoy it", "body": "You're about to discover you don't." },
+            { "index": 6, "headline": "Now smoke your final cigarette...", "body": "" },
+            { "index": 7, "headline": "Press \"continue\" when you're done", "body": "Do not forget to really observe it." },
+            { "index": 8, "headline": "That was your last cigarette", "body": "You are now a non-smoker." }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Panic",
+      "timing": "Hour 1",
+      "icon": "warning",
+      "color": "#FEE2E2",
+      "lessons": [
+        {
+          "title": "What your mind is doing",
+          "subheading": "Your brain reacts in different ways",
+          "slides": [
+            { "index": 1, "headline": "How are you feeling right now?", "body": "", "options": ["Anxious", "Panicky", "Regretful", "Strange", "Totally fine"] },
+            { "index": 2, "headline": "Whatever you're feeling, it has nothing to do with nicotine.", "body": "Nicotine hasn't even left your body yet.\nIt's simply your mind objecting to change.\nEvery smoker feels this when they stop, and it disappears quickly." },
+            { "index": 3, "headline": "You haven't lost anything", "body": "If you had, you would feel genuine distress.\nWhat you're feeling is the belief that cigarettes were giving you something.\nThey never were." },
+            { "index": 4, "headline": "Cigarettes cause irritation and then temporarily relieve it.", "body": "You believed it was helping you.\nNow that you have stopped, the irritation is ending.\nYour mind is confused." },
+            { "index": 5, "headline": "This isn't panic.", "body": "It's the beginning of freedom.\nYour mind is simply catching up to what your body already knows:\nThere is nothing to fear." }
+          ]
+        },
+        {
+          "title": "What to do right now",
+          "subheading": "A single action calms you faster then expected",
+          "slides": [
+            { "index": 1, "headline": "You are in control.", "body": "" },
+            { "index": 2, "headline": "Sit still for 10 seconds.", "body": "Nothing special, stay where you are.\nLet your body show you what's actually happening." },
+            { "index": 3, "headline": "Now notice the feeling", "body": "Most smokers notice it eases the second they stop reacting to it.", "options": ["it eased", "feels the same", "not sure"] },
+            { "index": 4, "headline": "Any change shows you something important", "body": "If a feeling can shift in seconds, it wasn't a real need." },
+            { "index": 5, "headline": "You're completely fine.", "body": "This feeling passes on its own.\nYour body is already moving forward." }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "First Craving",
+      "timing": "Hour 2",
+      "icon": "flame",
+      "color": "#FEF1DB",
+      "lessons": [
+        {
+          "title": "Identifying this sensation",
+          "subheading": "Your brain is misreading withdrawal signals",
+          "slides": [
+            { "index": 1, "headline": "This is the withdrawal signal from your LAST cigarette", "body": "It shows up when nicotine starts dropping." },
+            { "index": 2, "headline": "Where did you feel it first?", "body": "", "options": ["Chest pressure", "Stomach pull", "Throat tightness", "Hands restless", "Head tension", "Hard to describe"] },
+            { "index": 3, "headline": "That feeling isn't you wanting a cigarette.", "body": "It's your body clearing the last one." },
+            { "index": 4, "headline": "A craving isn't something rising.", "body": "It's something ending.\nNicotine leaving your bloodstream." },
+            { "index": 5, "headline": "This wave has a shape.", "body": "It peaks.\nThen it falls.\nAlways." }
+          ]
+        },
+        {
+          "title": "How to ride the wave",
+          "subheading": "A single action calms you faster then expected",
+          "slides": [
+            { "index": 1, "headline": "You're about to watch the craving change by itself.", "body": "You're not calming it.\nYou're observing it." },
+            { "index": 2, "headline": "Let the craving do whatever it wants for a moment.", "body": "\"It cannot grow from here\"" },
+            { "index": 3, "headline": "What is the craving doing right now?", "body": "", "options": ["Easing", "Holding steady", "Hard to tell"] },
+            { "index": 4, "headline": "The wave always moves on its own.", "body": "Even if you can't feel it clearly, this moment marks the turn.\nCraving doesn't grow from here, it fades." },
+            { "index": 5, "headline": "You're not wanting nicotine.", "body": "You're feeling the last nicotine leaving your system.\nThat's why the wave shifts." }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Autopilot Urges",
+      "timing": "Hours 3-6",
+      "icon": "sync",
+      "color": "#DBEAFE",
+      "lessons": [
+        {
+          "title": "Why this urge happened",
+          "subheading": "What actually happened?",
+          "slides": [
+            { "index": 1, "headline": "This urge came out of nowhere, didn't it?", "body": "That sudden pull, as if your hand should be doing something." },
+            { "index": 2, "headline": "This is not desire", "body": "It's the old routine firing automatically, the same way you check your phone without thinking." },
+            { "index": 3, "headline": "If this were real want, you would feel it constantly.", "body": "But it only appears at the moments you used to smoke." },
+            { "index": 4, "headline": "This is habit, not hunger.", "body": "And habits vanish the moment you interrupt them." }
+          ]
+        },
+        {
+          "title": "Break the loop",
+          "subheading": "Cravings peak and fall quickly",
+          "slides": [
+            { "index": 1, "headline": "Let's interrupt this reflex.", "body": "" },
+            { "index": 2, "headline": "Choose one:", "body": "• Stand up for one second\n• Shift where you're sitting\n• Touch something near you\n• Place both hands together\n• Turn your head left and right" },
+            { "index": 3, "headline": "Good", "body": "That tiny shift is enough to break old patterns" }
+          ]
+        },
+        {
+          "title": "Check the change",
+          "subheading": "Most autopilot urges weaken immediately",
+          "slides": [
+            { "index": 1, "headline": "Now notice what's left of the urge.", "body": "No judgement, just look at it honestly.", "options": ["it's less", "it's mostly gone", "Hard to tell"] },
+            { "index": 2, "headline": "Automatic urges collapse the moment you interrupt them.", "body": "A real desire wouldn't vanish easily." },
+            { "index": 3, "headline": "You never wanted a cigarette.", "body": "You felt a leftover reflex from the old routine.\nNothing more." }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bargaining",
+      "timing": "Hours 6-9",
+      "icon": "chatbubbles",
+      "color": "#FEF4D1",
+      "lessons": [
+        {
+          "title": "What the voice is...",
+          "subheading": "This is the addiction negotiating for survival",
+          "slides": [
+            { "index": 1, "headline": "A thought has just slipped in", "body": "Something like: 'just one', 'maybe later', or 'did I rush this?'" },
+            { "index": 2, "headline": "This is NOT you.", "body": "This is the addiction trying to survive" },
+            { "index": 3, "headline": "Notice how the voice only ever asks for ONE.", "body": "It never asks for the whole pack, only the first cigarette." },
+            { "index": 4, "headline": "The first cigarette IS the addiction", "body": "It's not a treat. It's the trap." }
+          ]
+        },
+        {
+          "title": "The truth",
+          "subheading": "Stop engaging with the voice",
+          "slides": [
+            { "index": 1, "headline": "This thought appears ONLY when the physical withdrawal is fading.", "body": "When the body gets better, the addiction panics." },
+            { "index": 2, "headline": "It offers the 'just one' lie because it knows you won't fall for anything bigger.", "body": "That's why it sounds reasonable." },
+            { "index": 3, "headline": "If you truly wanted a cigarette, you'd be thinking about it nonstop.", "body": "Instead it appears suddenly, quietly, at the perfect moment to trick you." },
+            { "index": 4, "headline": "You're not craving. You're being sold something.", "body": "Now that you see the trick, it loses its power." }
+          ]
+        },
+        {
+          "title": "Lock the decision",
+          "subheading": "Remove the bargaining power",
+          "slides": [
+            { "index": 1, "headline": "Now let's remove the voice entirely.", "body": "" },
+            { "index": 2, "headline": "Tap to confirm the truth", "body": "One cigarette = full relapse." },
+            { "index": 3, "headline": "State your position clearly", "body": "Type \"I am finished with nicotine\"" },
+            { "index": 4, "headline": "There is nothing to negotiate", "body": "The decision is already made." }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Empty Space",
+      "timing": "Hours 9-14",
+      "icon": "cloudy-night",
+      "color": "#E0E7FF",
+      "lessons": [
+        {
+          "title": "Why you feel hollow",
+          "subheading": "The absence of irritation can play games",
+          "slides": [
+            { "index": 1, "headline": "You may feel a strange empty or flat feeling right now.", "body": "This surprises almost every smoker." },
+            { "index": 2, "headline": "This isn't something missing.", "body": "This is what it feels like when the irritation from nicotine is gone." },
+            { "index": 3, "headline": "Your Big Monster beliefs used to fill this space with a cigarette.", "body": "When the irritation disappears, the space feels unfamiliar." },
+            { "index": 4, "headline": "This hollow feeling is not loss.", "body": "It is the first real sign that the Little Monster is weakening." }
+          ]
+        },
+        {
+          "title": "Reframe the gap",
+          "subheading": "The gap is space returning, not something missing",
+          "slides": [
+            { "index": 1, "headline": "Look around the room for a moment.", "body": "You will see nothing is missing." },
+            { "index": 2, "headline": "The gap you feel is not emptiness.", "body": "It is the absence of tension you have been carrying with you." },
+            { "index": 3, "headline": "Your mind is misreading relief as loss.", "body": "That is the Big Monster talking.\nThe body is not asking for anything." },
+            { "index": 4, "headline": "This space is yours again.", "body": "You removed irritation, not comfort." }
+          ]
+        },
+        {
+          "title": "Quick reset",
+          "subheading": "Remove the bargaining power",
+          "slides": [
+            { "index": 1, "headline": "Stand up for a moment.", "body": "" },
+            { "index": 2, "headline": "Raise your arms slightly, then lower them.", "body": "" },
+            { "index": 3, "headline": "Check how you feel now.", "body": "A small shift is usually enough to show this was a moment, not a loss." },
+            { "index": 4, "headline": "The hollow feeling moves quickly once you stop treating it as something missing.", "body": "" }
+          ]
+        },
+        {
+          "title": "Notice what did not happen",
+          "subheading": "Focus on the moment",
+          "slides": [
+            { "index": 1, "headline": "Did anything actually go wrong in the last few minutes", "body": "", "options": ["No", "I felt strange, but nothing happened"] },
+            { "index": 2, "headline": "Exactly nothing happened", "body": "The feeling was harmless and passed on its own" },
+            { "index": 3, "headline": "Here is the truth: you do not miss smoking.", "body": "You are feeling the absence of irritation." }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "High Pressure Window",
+      "timing": "Hours 12-16",
+      "icon": "speedometer",
+      "color": "#FECACA",
+      "lessons": [
+        {
+          "title": "Why pressure appears here",
+          "subheading": "Stress, boredom, or reward urges creep in",
+          "slides": [
+            { "index": 1, "headline": "You might feel a spike of pressure right now.", "body": "Stress, boredom, agitation or a sudden urge.\nThis catches almost every smoker by surprise." },
+            { "index": 2, "headline": "This feeling appears because your brain linked this part of the day with smoking.", "body": "It's a learned routine, not a chemical need." },
+            { "index": 3, "headline": "Nicotine withdrawal is already almost gone by now.", "body": "So this pressure cannot be nicotine calling you." },
+            { "index": 4, "headline": "What you're feeling is the Big Monster — the mental habit — trying to replay an old pattern.", "body": "This is the mind, not the body." }
+          ]
+        },
+        {
+          "title": "Pressure reality check",
+          "subheading": "Smoking never relaxed you. It ended withdrawal",
+          "slides": [
+            { "index": 1, "headline": "Before you react to the urge, look at it directly.", "body": "Most smokers never do this — they smoke automatically." },
+            { "index": 2, "headline": "What does this pressure feel like right now", "body": "", "options": ["Stress", "Bored", "Restless", "Reward-seeking", "Heavy mood", "Hard to describe"] },
+            { "index": 3, "headline": "Good.", "body": "That is completely normal." },
+            { "index": 4, "headline": "You used to smoke here to silence withdrawal.", "body": "But the withdrawal is almost finished." },
+            { "index": 5, "headline": "That means this pressure is not your body asking for nicotine.", "body": "It's the mind remembering an old shortcut." },
+            { "index": 6, "headline": "This is not danger.", "body": "It's not \"losing control.\"\nIt's simply an old mental link playing itself out." }
+          ]
+        },
+        {
+          "title": "What this urge resembles",
+          "subheading": "Identity the feeling of certainty",
+          "slides": [
+            { "index": 1, "headline": "Identifying the feeling removes half its power.", "body": "" },
+            { "index": 2, "headline": "Which description fits best", "body": "", "options": ["\"This feels like stress.\"", "\"This feels like boredom.\"", "\"This feels like restlessness.\"", "\"This feels like reward-seeking.\"", "\"I'm not sure.\""] },
+            { "index": 3, "headline": "Great. You've just exposed it.", "body": "When you name the urge, the Big Monster loses its disguise." },
+            { "index": 4, "headline": "You're not craving nicotine.", "body": "You're responding to a feeling you once paired with smoking." }
+          ]
+        },
+        {
+          "title": "Time to reset",
+          "subheading": "Physical shifts lower urges reliably",
+          "slides": [
+            { "index": 1, "headline": "Stand up for a moment.", "body": "Just once." },
+            { "index": 2, "headline": "Now move to another spot in the room.", "body": "Two steps is enough." },
+            { "index": 3, "headline": "Take one steady breath.", "body": "No technique, just a pause." },
+            { "index": 4, "headline": "This tiny shift breaks the pattern instantly.", "body": "Your body resets faster than the habit does." }
+          ]
+        },
+        {
+          "title": "Feel the shift",
+          "subheading": "Most pressure reduces immediately after rest",
+          "slides": [
+            { "index": 1, "headline": "Notice the urge right now.", "body": "Is it the same, or did it shift even slightly", "options": ["It dropped", "It softened", "It's still there", "Hard to tell"] },
+            { "index": 2, "headline": "If it changed at all — even 5% — that tells you everything.", "body": "Nicotine wasn't the cause." },
+            { "index": 3, "headline": "This pressure was never a real need.", "body": "It was a moment, and it's already moving on." }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "First Wake Up",
+      "timing": "Hours 10-20",
+      "icon": "sunny",
+      "color": "#FEF9C3",
+      "lessons": [
+        {
+          "title": "What this morning urge is",
+          "subheading": "The addiction trained you to expect this",
+          "slides": [
+            { "index": 1, "headline": "You might feel a morning pull right now,", "body": "a slight emptiness, a tug, or the thought \"I usually smoke now.\"\nThis feeling happens to almost every smoker on their first free morning." },
+            { "index": 2, "headline": "This is not nicotine calling you.", "body": "You've been asleep for hours, withdrawal barely moves during sleep." },
+            { "index": 3, "headline": "What you're feeling is conditioning.", "body": "Your brain expects a cigarette because you've always given it one here." },
+            { "index": 4, "headline": "The Little Monster is almost gone.", "body": "This is the Big Monster, the mental habit, replaying the morning script." },
+            { "index": 5, "headline": "This is not a craving.", "body": "It's a memory." }
+          ]
+        },
+        {
+          "title": "Morning reality check",
+          "subheading": "The voice disappears when you stop engaging",
+          "slides": [
+            { "index": 1, "headline": "You just slept through the longest nicotine gap of your entire day.", "body": "You didn't wake up at 2am panicking for a cigarette." },
+            { "index": 2, "headline": "Your body didn't ask for nicotine overnight.", "body": "That proves you don't need it to function." },
+            { "index": 3, "headline": "The feeling you have right now is the habit noticing the routine is broken, not withdrawal.", "body": "" },
+            { "index": 4, "headline": "Before you smoked in the morning...", "body": "the urge didn't even exist.\nIt was created by the cycle, not your body." },
+            { "index": 5, "headline": "You woke up clean.", "body": "Your body is not missing anything." }
+          ]
+        },
+        {
+          "title": "Remember your why",
+          "subheading": "Avoid the false morning pull",
+          "slides": [
+            { "index": 1, "headline": "Think about your reason for quitting", "body": "The thing that matters more than any cigarette ever did." },
+            { "index": 2, "headline": "Now bring that reason to mind for a moment.", "body": "It can be health, money, breathing, stress, control, or something else entirely." },
+            { "index": 3, "headline": "This reason didn't appear today.", "body": "It was there long before you stopped.\nThe morning urge doesn't erase it." },
+            { "index": 4, "headline": "Your reason explains why you quit.", "body": "The urge explains nothing.\nIt's simply the old routine waking up." },
+            { "index": 5, "headline": "You decided to stop for a real, practical reason.", "body": "That decision still stands.\nThe morning pull passes. Your reason does not." }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Eating Without Smoking",
+      "timing": "Hours 12-24",
+      "icon": "restaurant",
+      "color": "#D1FAE5",
+      "lessons": [
+        {
+          "title": "Why this urge appears",
+          "subheading": "The meal trigger was a learned association",
+          "slides": [
+            { "index": 1, "headline": "If you feel a pull to smoke after eating, that is normal.", "body": "Most smokers built a routine here without noticing." },
+            { "index": 2, "headline": "This urge appears because your brain paired meals with a cigarette.", "body": "It became part of the \"finishing the meal\" ritual." },
+            { "index": 3, "headline": "Your body isn't asking for nicotine.", "body": "The meal didn't create a chemical need.\nThis is the old routine trying to play itself out." },
+            { "index": 4, "headline": "This urge is the Big Monster pattern, not withdrawal.", "body": "The Little Monster is almost gone by now." }
+          ]
+        },
+        {
+          "title": "Reality Check",
+          "subheading": "The after meal cigarette never helped you",
+          "slides": [
+            { "index": 1, "headline": "Notice the exact thought that appeared after eating.", "body": "Or maybe it's just this \"feeling\"" },
+            { "index": 2, "headline": "That feeling of \"something missing\" isn't a loss.", "body": "It's the absence of irritation for the first time after a meal.\nYou used to end withdrawal here without realising it." },
+            { "index": 3, "headline": "Smoking after eating never helped digestion, mood, or relaxation.", "body": "It only stopped the withdrawal that smoking created." },
+            { "index": 4, "headline": "The urge you feel now is the routine waiting for a cue.", "body": "It passes when the cue isn't answered.\nThe body is already satisfied from the meal." }
+          ]
+        },
+        {
+          "title": "Reset mouth and hands",
+          "subheading": "Avoid the false morning pull",
+          "slides": [
+            { "index": 1, "headline": "Let's do a quick reset", "body": "We're gonna trick your brain" },
+            { "index": 2, "headline": "Take a sip of water or rinse your mouth.", "body": "This clears the \"cigarette after taste\" expectation." },
+            { "index": 3, "headline": "Now do something small with your hands.", "body": "Pick up a fork, cup, or object near you.\nYou're replacing the automatic reach-for-cigarette motion." },
+            { "index": 4, "headline": "How does the urge feel now?", "body": "", "options": ["Less", "Mostly gone", "Still there", "Hard to tell"] },
+            { "index": 5, "headline": "If it shifted even slightly, it shows something important.", "body": "The urge was routine, not need." }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Afternoon Slump",
+      "timing": "Hours 24-36",
+      "icon": "battery-half",
+      "color": "#FED7AA",
+      "lessons": [
+        {
+          "title": "What this tiredness is",
+          "subheading": "The natural rhythm dip you can expect",
+          "slides": [
+            { "index": 1, "headline": "If you feel tired, flat or unfocused right now, that's normal.", "body": "This is the time of day most people experience a natural dip." },
+            { "index": 2, "headline": "This dip isn't withdrawal.", "body": "Your nicotine level dropped hours ago.\nThe body has adjusted." },
+            { "index": 3, "headline": "Your brain is used to linking this tired moment with \"a cigarette will fix it.\"", "body": "But the cigarette never gave energy, it relieved withdrawal." },
+            { "index": 4, "headline": "Right now you're just tired.", "body": "Not deprived.\nNot crashing.\nYou're feeling a human rhythm, not a nicotine need." }
+          ]
+        },
+        {
+          "title": "Energy check",
+          "subheading": "Smoking made afternoon fatigue worse",
+          "slides": [
+            { "index": 1, "headline": "Before you react to the tired feeling, check what it actually is.", "body": "This stops the brain from mislabelling it as craving." },
+            { "index": 2, "headline": "What do you feel?", "body": "", "options": ["Sleepy", "No energy", "Heavy head", "Hard to focus", "Irritable", "Flat mood", "Just tired", "Hard to describe"] },
+            { "index": 3, "headline": "Good. That confirms this isn't withdrawal.", "body": "Withdrawal doesn't create afternoon tiredness.\nLife does." },
+            { "index": 4, "headline": "Nicotine didn't give energy.", "body": "It triggered adrenaline to cover the slump, then dropped you lower later." },
+            { "index": 5, "headline": "Tired is just tired.", "body": "You're not missing anything." }
+          ]
+        },
+        {
+          "title": "Move your body",
+          "subheading": "Light movement restores clarity quickly",
+          "slides": [
+            { "index": 1, "headline": "Let's do a reset.", "body": "" },
+            { "index": 2, "headline": "Stand up and take 10 slow steps in any direction.", "body": "This nudges blood flow and shakes off the slump." },
+            { "index": 3, "headline": "How do you feel now?", "body": "", "options": ["Clearer", "Slightly better", "Same", "Hard to tell"] },
+            { "index": 4, "headline": "If anything shifted, even a little, it shows the dip wasn't nicotine.", "body": "It was just the time of day, and it will pass on its own." }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nostalgia Trap",
+      "timing": "Hours 24-48",
+      "icon": "time",
+      "color": "#C7D2FE",
+      "lessons": [
+        {
+          "title": "Why the memory appears",
+          "subheading": "Your mind pulls old smoking moments forward",
+          "slides": [
+            { "index": 1, "headline": "If a specific smoking memory suddenly showed up, that's normal.", "body": "This is the moment the addiction tries to make smoking look better than it ever was." },
+            { "index": 2, "headline": "Nostalgia appears when the Big Monster realises you're moving on without it.", "body": "It uses old moments to pull you back." },
+            { "index": 3, "headline": "This isn't craving.", "body": "It's the mind replaying a highlight reel, without the real details." },
+            { "index": 4, "headline": "This is not desire.", "body": "It's a replay." }
+          ]
+        },
+        {
+          "title": "Which memory surfaced",
+          "subheading": "Identify the specific moment your brain replayed",
+          "slides": [
+            { "index": 1, "headline": "Which memory came up?", "body": "", "options": ["After work", "Social event", "Balcony or outside break", "First cigarette of the day", "Before bed", "Driving", "Something else"] },
+            { "index": 2, "headline": "Now look at that moment as if you're watching a short clip.", "body": "Don't judge it. Just see what happened." },
+            { "index": 3, "headline": "What were you actually feeling before the cigarette?", "body": "", "options": ["Stress", "Tired", "Restless", "Bored", "Social pressure", "Habit", "Can't remember"] },
+            { "index": 4, "headline": "Good. That feeling matters more than the cigarette.", "body": "Cigarettes never created pleasure, they removed withdrawal from the last one." }
+          ]
+        },
+        {
+          "title": "What it actually was",
+          "subheading": "Every 'special' cigarette was withdrawal relief",
+          "slides": [
+            { "index": 1, "headline": "Think of that moment again.", "body": "The exact one.\nNow add back the parts your mind removed." },
+            { "index": 2, "headline": "Add the taste.", "body": "The smell.\nThe throat hit.\nYour memory didn't show you these." },
+            { "index": 3, "headline": "Add the feeling you had ten minutes later.", "body": "The restlessness. The irritation returning.\nThe next cigarette forming." },
+            { "index": 4, "headline": "Now compare the clip your mind replayed...", "body": "To the full version you just reconstructed." },
+            { "index": 5, "headline": "Nostalgia only works when details are missing.", "body": "When you look at the full moment, the urge collapses." }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Second Night",
+      "timing": "Hours 36-60",
+      "icon": "moon",
+      "color": "#A5B4FC",
+      "lessons": [
+        {
+          "title": "Why the voice returns",
+          "subheading": "The addiction uses false confidence to get you",
+          "slides": [
+            { "index": 1, "headline": "The second night is a classic trap.", "body": "By now you have done most of the work.\nNicotine is almost out of your body.\nThis is exactly when the addiction tries one last trick." },
+            { "index": 2, "headline": "The voice sounds calm on purpose.", "body": "Earlier it shouted: \"You can't do this.\"\nNow it whispers: \"You're fine now. You can handle one.\"\nSame monster. Different mask." },
+            { "index": 3, "headline": "What is really happening?", "body": "The Little Monster is starving.\nThe worst of the physical pangs are over.\nWhat you are hearing now is the Big Monster — the brainwashing — trying to pull you back." },
+            { "index": 4, "headline": "This is not a new craving.", "body": "This is not your body asking for nicotine.\nIt is your old belief system trying to recover control.\nYour body is already proving it can live without cigarettes." },
+            { "index": 5, "headline": "Name it correctly.", "body": "This is the last echo of the addiction.\nNot a need.\nNot a sign you have failed." }
+          ]
+        },
+        {
+          "title": "Second night reality check",
+          "subheading": "Calmness here is progress, not permission",
+          "slides": [
+            { "index": 1, "headline": "Let us be brutally clear.", "body": "Every long-term failure starts with \"just one\".\nNot a packet. Not a week.\nOne cigarette. One puff." },
+            { "index": 2, "headline": "What \"just one\" really does:", "body": "You have starved the little monster for almost two days.\nOne cigarette gives it a full fresh fix.\nYour subconscious hears: \"These things are still precious.\"" },
+            { "index": 3, "headline": "How the slide happens:", "body": "First thought: \"That was not even nice. I must be over it.\"\nNext thought: \"If I had one and nothing exploded, I can have another.\"\nIn a few days you are back where you started, only more discouraged." },
+            { "index": 4, "headline": "Compare the trades.", "body": "On one side: two days of progress, proof your body can live without nicotine, money saved, breath and control already improving.\nOn the other side: a few seconds of ending a craving that was already fading." },
+            { "index": 5, "headline": "Lock the rule.", "body": "One cigarette is not a test.\nOne cigarette is full relapse." }
+          ]
+        },
+        {
+          "title": "Recognise your progress",
+          "subheading": "You are far beyond the hardest part",
+          "slides": [
+            { "index": 1, "headline": "Look at what you've already done", "body": "Pause and actually register this: you've already come through the storm.\nYou got through urges, routines, and spikes of doubt without smoking.\nThat isn't luck. That's you.\nYou're allowed to feel proud of that." },
+            { "index": 2, "headline": "Count the wins", "body": "Today alone you've: gone through strong moments without smoking; proved you can handle work, home and stress without a cigarette; and watched cravings rise and fall on their own.\nEach of those is hard evidence you don't need nicotine." },
+            { "index": 3, "headline": "What that means", "body": "If you were truly helpless, you would have smoked already.\nYou didn't.\nThat means the addiction is weaker than you thought and you are stronger than you believed." },
+            { "index": 4, "headline": "The second night is not a test", "body": "This isn't the universe checking if you're serious.\nIt's just the mind poking the bruise one last time.\nThe physical story of nicotine in your body is ending.\nThere's nothing to prove.\nOnly something to protect." },
+            { "index": 5, "headline": "Say it plainly", "body": "You've come too far to throw this away for one cigarette.\nOne cigarette is not a harmless experiment.\nOne cigarette is a full relapse.\nKeep the progress.\nLet the second night pass." }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Freedom Confirmation",
+      "timing": "Hours 60-72",
+      "icon": "trophy",
+      "color": "#BBF7D0",
+      "lessons": [
+        {
+          "title": "What is true right now",
+          "subheading": "Nicotine is gone and you are improving",
+          "slides": [
+            { "index": 1, "headline": "You have crossed the threshold", "body": "By this point, nicotine is out of your body.\nEvery physical symptom that ever kept you smoking has ended.\nThere is nothing left to \"wait for\"." },
+            { "index": 2, "headline": "This matters more than you think", "body": "Many smokers reach this point and think, \"Maybe I wasn't really addicted.\"\nThat illusion appears because the withdrawal has ended — not because addiction never existed." },
+            { "index": 3, "headline": "Look at the reality", "body": "If nicotine truly helped you, you would feel worse right now.\nInstead you feel clearer, calmer, lighter.\nThis is what life was always supposed to feel like." },
+            { "index": 4, "headline": "No more little monster", "body": "The physical addiction is gone.\nYou are not fighting anything inside your body anymore.\nWhat's left is old mental habit, not a chemical need." }
+          ]
+        },
+        {
+          "title": "Your identity",
+          "subheading": "You are now a non smoker",
+          "slides": [
+            { "index": 1, "headline": "You are not 'trying' anymore", "body": "Trying belongs to smokers.\nYou are not trying to quit.\nYou have quit.\nThe addiction is finished." },
+            { "index": 2, "headline": "What makes a smoker?", "body": "A smoker is someone who believes they need cigarettes.\nYou no longer believe that.\nYour body no longer wants nicotine." },
+            { "index": 3, "headline": "Your identity is simple now", "body": "You are a non-smoker.\nNot temporarily.\nNot conditionally.\nCompletely." },
+            { "index": 4, "headline": "One thing to avoid", "body": "Non-smokers don't test themselves with cigarettes.\nThey don't take \"just one\" to see what happens.\nThey simply don't want them." }
+          ]
+        },
+        {
+          "title": "Confirm freedom",
+          "subheading": "This is your final affirmation",
+          "slides": [
+            { "index": 1, "headline": "See what you actually did", "body": "You didn't give anything up.\nYou removed a trap.\nYou ended irritation.\nYou gained freedom." },
+            { "index": 2, "headline": "One last look back", "body": "If cigarettes had truly added anything valuable, you would feel the loss now.\nYou don't.\nThat tells you everything.\nThe only thing missing is the discomfort they used to create." },
+            { "index": 3, "headline": "Lock the truth", "body": "Say it clearly: \"I do not smoke. I do not want to smoke. There is nothing to go back to.\"\nThis isn't positive thinking.\nIt's a description of reality." },
+            { "index": 4, "headline": "The final step", "body": "From this moment forward, you live the life every smoker wishes they had:\nfree, clear, unchained.\nThis isn't a trial.\nThis is your new normal." }
+          ]
+        }
+      ]
+    }
+  ]
+}

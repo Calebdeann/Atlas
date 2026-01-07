@@ -1,0 +1,304 @@
+// Prisma configuration
+generator client {
+  provider = "prisma-client-js"
+  output   = "../node_modules/.prisma/client"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// User model - linked to Supabase auth.users
+model User {
+  id                String   @id @db.Uuid
+  email             String   @unique
+  username          String?  @unique
+  profilePictureUrl String?  @map("profile_picture_url")
+  appsFlyerId       String?  @map("appsflyer_id") // AppsFlyer device ID for S2S attribution
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  // Relations
+  onboardingData    OnboardingData?
+  timer             SmokelessTimer?
+  dailyCheckIns     DailyCheckIn[]
+  cravingLogs       CravingLog[]
+  lessonProgress    UserLessonProgress[]
+  therapistMessages TherapistMessage[]
+  posts             Post[]
+  replies           Reply[]
+  postLikes         PostLike[]
+  replyLikes        ReplyLike[]
+
+  @@map("users")
+}
+
+// Onboarding data - all the personalization questions
+// Can be created by anonymous users (deviceId only) and linked to userId on signup
+model OnboardingData {
+  id       String  @id @default(uuid()) @db.Uuid
+  userId   String? @unique @db.Uuid
+  deviceId String? @unique @map("device_id")
+
+  // All onboarding responses stored as flexible JSON
+  // Structure: { name, age, ageStarted, whatToQuit, whyStarted[], runningFrom[], values[],
+  //              cravingTriggers[], whereHeard, hasSignedCommitment, subscriptionPurchased,
+  //              subscriptionType, reviewRequested, quitDate, packetPrice, cigarettesPerDay,
+  //              completedPhases: { A1: true, A2: true, ... } }
+  responses Json @default("{}")
+
+  // Influencer skip code (kept separate for analytics queries)
+  onboardingSkipCode String? @map("onboarding_skip_code")
+
+  // Metadata
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations (optional - anonymous users won't have a user)
+  user User? @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("onboarding_data")
+}
+
+// Smokeless timer - tracks quit progress
+model SmokelessTimer {
+  id     String @id @default(uuid()) @db.Uuid
+  userId String @unique @db.Uuid
+
+  // Original quit date (when they first started)
+  quitDate DateTime
+
+  // User settings for calculations
+  cigarettesPerDay  Int   @default(20)
+  costPerPack       Float @default(10.0)
+  cigarettesPerPack Int   @default(20)
+
+  // Metadata
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  user     User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  relapses Relapse[]
+
+  @@map("smokeless_timers")
+}
+
+// Relapse - tracks when user relapsed (resets timer)
+model Relapse {
+  id      String @id @default(uuid()) @db.Uuid
+  timerId String @db.Uuid
+
+  // When the relapse happened
+  relapsedAt DateTime @default(now())
+  notes      String?
+
+  // Extended relapse data (JSON for flexibility)
+  // Structure: { timingAgo: string, reason: string, askedForHelp: boolean, cigaretteCount?: number }
+  relapseData Json?
+
+  // Metadata
+  createdAt DateTime @default(now())
+
+  // Relations
+  timer SmokelessTimer @relation(fields: [timerId], references: [id], onDelete: Cascade)
+
+  @@index([timerId, relapsedAt])
+  @@map("relapses")
+}
+
+// Daily check-in - mood and progress tracking
+model DailyCheckIn {
+  id     String @id @default(uuid()) @db.Uuid
+  userId String @db.Uuid
+
+  // Check-in data
+  date     DateTime @default(now())
+  mood     String // 'great' | 'good' | 'okay' | 'struggling'
+  cravings Int    @default(0) // 0-10 scale
+  notes    String?
+
+  // Activities completed
+  activities String[] // ['meditation', 'exercise', 'hydration', etc.]
+
+  // Metadata
+  createdAt DateTime @default(now())
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, date])
+  @@map("daily_check_ins")
+}
+
+// Craving log - panic flow and craving tracking
+model CravingLog {
+  id     String @id @default(uuid()) @db.Uuid
+  userId String @db.Uuid
+
+  // Craving data
+  timestamp DateTime @default(now())
+  intensity Int      @default(5) // 1-10 scale
+  trigger   String? // What triggered it
+  location  String? // Where it happened
+  emotion   String? // How they felt
+
+  // Response
+  coping       String[] // Coping strategies used
+  panicFlowUsed Boolean @default(false)
+  overcome     Boolean @default(false)
+  notes        String?
+
+  // Metadata
+  createdAt DateTime @default(now())
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, timestamp])
+  @@map("craving_logs")
+}
+
+// Module - educational content modules
+model Module {
+  id     String @id @default(uuid()) @db.Uuid
+  name   String @unique
+  timing String // e.g., "Pre-quit", "Hour 1", "Hours 3-6"
+  icon   String // Ionicons name
+  color  String // Hex color for icon background
+  order  Int    @unique // Display order, 0 = Preparation Exercise
+
+  // Relations
+  lessons Lesson[]
+
+  // Metadata
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("modules")
+}
+
+// Lesson - individual lessons within a module
+model Lesson {
+  id         String @id @default(uuid()) @db.Uuid
+  moduleId   String @db.Uuid
+  title      String
+  subheading String
+  slides     Json   // Array of slide objects
+  order      Int    // Order within module
+
+  // Relations
+  module   Module               @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  progress UserLessonProgress[]
+
+  // Metadata
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([moduleId, order])
+  @@map("lessons")
+}
+
+// UserLessonProgress - tracks which lessons a user has completed
+model UserLessonProgress {
+  id          String   @id @default(uuid()) @db.Uuid
+  userId      String   @db.Uuid
+  lessonId    String   @db.Uuid
+  completedAt DateTime @default(now())
+
+  // Relations
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lesson Lesson @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, lessonId])
+  @@index([userId])
+  @@map("user_lesson_progress")
+}
+
+// TherapistMessage - AI therapist chat messages
+model TherapistMessage {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  role      String   // 'user' | 'assistant'
+  content   String
+  createdAt DateTime @default(now())
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@map("therapist_messages")
+}
+
+// ==================== Community Models ====================
+
+// Post - community posts
+model Post {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  content   String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  user    User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  replies Reply[]
+  likes   PostLike[]
+
+  @@index([userId])
+  @@index([createdAt])
+  @@map("posts")
+}
+
+// Reply - replies to posts
+model Reply {
+  id        String   @id @default(uuid()) @db.Uuid
+  postId    String   @db.Uuid
+  userId    String   @db.Uuid
+  content   String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  post  Post        @relation(fields: [postId], references: [id], onDelete: Cascade)
+  user  User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  likes ReplyLike[]
+
+  @@index([postId])
+  @@index([userId])
+  @@map("replies")
+}
+
+// PostLike - likes on posts
+model PostLike {
+  id        String   @id @default(uuid()) @db.Uuid
+  postId    String   @db.Uuid
+  userId    String   @db.Uuid
+  createdAt DateTime @default(now())
+
+  // Relations
+  post Post @relation(fields: [postId], references: [id], onDelete: Cascade)
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([postId, userId])
+  @@index([postId])
+  @@map("post_likes")
+}
+
+// ReplyLike - likes on replies
+model ReplyLike {
+  id        String   @id @default(uuid()) @db.Uuid
+  replyId   String   @db.Uuid
+  userId    String   @db.Uuid
+  createdAt DateTime @default(now())
+
+  // Relations
+  reply Reply @relation(fields: [replyId], references: [id], onDelete: Cascade)
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([replyId, userId])
+  @@index([replyId])
+  @@map("reply_likes")
+}
